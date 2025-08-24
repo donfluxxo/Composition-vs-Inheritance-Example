@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://3cagh84psnwn"]
+
+[ext_resource type="Script" uid="uid://dtunpgr3g3rjw" path="res://Scripts/special_npc_inherit.gd" id="1_hep6a"]
+
+[node name="SpecialNPC_Inherit" type="Node2D"]
+script = ExtResource("1_hep6a")

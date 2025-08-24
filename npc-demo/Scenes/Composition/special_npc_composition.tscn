@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3 uid="uid://dtfkv0gj0kyo4"]
+
+[ext_resource type="PackedScene" uid="uid://b757ec0a6ucny" path="res://Scenes/Composition/base_action.tscn" id="1_5pmy8"]
+[ext_resource type="PackedScene" uid="uid://cwjcuhcabb0lc" path="res://Scenes/Composition/special_action.tscn" id="2_ac260"]
+
+[node name="SpecialNPC_Composition" type="Node2D"]
+
+[node name="BaseAction" parent="." instance=ExtResource("1_5pmy8")]
+
+[node name="SpecialAction" parent="." instance=ExtResource("2_ac260")]

@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://bdxmvx6wm46ru"]
+
+[ext_resource type="PackedScene" uid="uid://b757ec0a6ucny" path="res://Scenes/Composition/base_action.tscn" id="1_t2p27"]
+
+[node name="BasicNPC_Composition" type="Node2D"]
+
+[node name="BaseAction" parent="." instance=ExtResource("1_t2p27")]
